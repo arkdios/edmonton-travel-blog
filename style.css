@@ -95,23 +95,8 @@ body {
     display: inline-block;
     margin: 0 6px;
 }
-/*  TODO (CSS #1): Nav links as buttons
-    Target: .site-nav a (the clickable element)
-    Typical values:
-    - display: inline-block so padding/background behave like a “button”.
-    You should define more properties to make links look like buttons:
-    - text color: usually var(--white)
-    - remove underline: text-decoration (often 'none')
-    - padding: increases clickable area (common: vertical 8–12px, horizontal 12–22px)
-    - border-radius: rounding (common: 4px–12px; or 999px for pill style)
-
-    Optional additions:
-    - background for non-hover state (transparent or subtle)
-    - font-weight (normal/bold)
-    - transition: smooth hover effect (often background-color 0.2s–0.3s)
-*/
+/* Nav links as buttons */
 .site-nav a { /* Design Studio section - chose A3*/
-    /* add more properties here */
     color: var(--white);
     text-decoration: none;
     padding: 10px 16px;
@@ -119,29 +104,12 @@ body {
     border-radius: 999px;
     background: rgba(255,255,255,0.12);
 }
-/*  TODO (CSS #2): Hover effect
-    Target: .site-nav a:hover
-    You should define what changes when the mouse hovers:
-    - background color: commonly var(--accent)
-    - optionally adjust text color (if contrast becomes poor)
-    - optionally change underline/border effect instead of background (design choice)
-*/
+/* Hover effect */
 .site-nav a:hover {
-    /* add properties here */
     background: var(--accent);
 }
-/* TODO (CSS #3): Active link highlight
-    Target: .site-nav a.active
-    This should make the current page link look “selected.”
-    Common approaches (choose one):
-    - subtle background (semi-transparent white)
-    - underline or border-bottom
-    - slightly different text color
-    - stronger font-weight
-    Keep it visually consistent with your hover style.
-*/
+/* Active link highlight */
 .site-nav a.active {
-    /* add properties here */
     background: rgba(255,255,255,0.24);
 }
 
@@ -169,76 +137,30 @@ body {
 .sidebar {
     flex: 1;
 }
-/*  TODO (CSS #4): Sidebar card look
-    Target: .sidebar
-    Goal: Make the sidebar area look like a clean panel.
-    Typical properties:
-    - background: var(--white)
-    - padding: 12px–20px
-    - border: 1px solid var(--border)
-    - border-radius: 8px–16px
-    Optional:
-    - slightly different background (very light tint)
-*/
+/* Sidebar card look */
 .sidebar {
-    /* add properties here */
     background: var(--white);
     padding: 16px;
     border: 1px solid var(--border);
     border-radius: 12px;
 }
-/*  TODO (CSS #5): Card styling (Box Model)
-    Target: .card
-    Goal: Make every card look like a readable block.
-    Typical properties:
-    - background: var(--white)
-    - padding: 14px–20px
-    - margin-bottom: 12px–18px
-    - border: 1px solid var(--border)
-    - border-radius: 8px–16px
-    Optional:
-    - box-shadow for depth (subtle; do not overdo)
-*/
+/* Card styling (Box Model) */
 .card { /* Design Studio section - chose B2*/
-    /* add properties here */
     background: var(--white);
     padding: 16px;
     margin-bottom: 15px;
     border-radius: 12px;
     box-shadow: 0 6px 18px rgba(0,0,0,0.08);
 }
-/* TODO (CSS #6): Meta line
-    Target: .meta
-    Goal: Smaller, less prominent text than body content.
-    Typical properties:
-    - font-size: around 0.85rem–0.95rem
-    - color: a muted grey (e.g., #666 or #777)
-    - margin-bottom: 6px–12px
-*/
+/* Meta line */
 .meta {
-    /* add properties here */
     font-size: 0.9rem;
     color: #666;
     margin-bottom: 10px;
 }
-/*  TODO (CSS #7): Tag “pill” styling
-    Target: .tag
-
-    Typical values:
-    - display: inline-block so padding/background behave properly.
-
-    Goal: Define more properties to make tags look like pill labels
-    - padding: small (vertical 4–7px, horizontal 10–16px)
-    - margin: small spacing between tags
-    - border: 1px solid (often #ccc or var(--border))
-    - border-radius: very large (e.g., 999px) for pill shape
-    Optional:
-    - background: white or very light tint
-    - text color: var(--primary) or var(--text)
-*/
+/* Tag “pill” styling */
 .tag {
     display: inline-block;
-    /* add more properties here */
     padding: 5px 12px;
     margin: 0 6p 6px 0;
     border: 1px solid var(--border);
@@ -247,17 +169,8 @@ body {
     color: var(--primary);
     font-size: 0.85rem;
 }
-/*  TODO (CSS #8): Video container
-    Target: .video-wrap
-    Goal: The iframe should appear inside a neat frame with rounded corners.
-    Typical properties:
-    - border: 1px solid var(--border)
-    - border-radius: 8px–16px
-    - overflow: hidden (important for rounded corners)
-    - background: #000 (prevents white gaps around the video)
-*/
+/* Video container */
 .video-wrap {
-    /* add properties here */
     border: 1px solid var(--border);
     border-radius: 12px;
     overflow: hidden;
@@ -269,13 +182,7 @@ body {
     border: 0;
     display: block;
 }
-/*  TODO (CSS #9): ID selector example
-    Target: #featured-video
-    - styles ONLY the element with id="featured-video"
-   
-    Goal: Use this to emphasize the featured section
-    - this is more specific than .card
-*/
+/* ID selector example */
 #featured-video {
     /*  Examples of what you CAN define here:
         - a different border style (solid/dashed)
@@ -287,19 +194,8 @@ body {
     border-left: 6px solid var(--border);
     padding-left: 14px;
 }
-/*  TODO (CSS #10): Notice styling
-    Target: .notice
-    Goal: Make instruction boxes stand out.
-    Typical properties:
-    - border: dashed (e.g., 1px dashed #bbb)
-    - padding: 10px–14px
-    - border-radius: 8px–16px
-    Optional:
-    - background: white or a very light tint
-    - slightly muted text color
-*/
+/* Notice styling */
 .notice {
-    /* add properties here */
     border: 1px dashed #bbb;
     padding: 12px;
     border-radius: 10px;
